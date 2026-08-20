@@ -116,7 +116,7 @@ function Myself() {
 
 
             <a
-              href="/resume/SoftwareEnginner.pdf"
+              href="/resume/SoftwareEngineer_SaiCharanTejaGavidi.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="hero-secondary-button"

@@ -2,7 +2,33 @@ import { ExternalLink, FolderGit2 } from "lucide-react";
 
 const projects = [
   {
-    id: 1,
+  id: 1,
+  title: "Personal Portfolio",
+
+  image: "/projects/portfolio.png",
+
+  description:
+    "A modern and responsive portfolio website showcasing my projects, technical skills, experience, and development journey with an interactive and clean user interface.",
+
+  technologies: [
+    "React.js",
+    "Vite",
+    "JavaScript",
+    "CSS3",
+    "Lucide React",
+    "Vercel",
+  ],
+
+  links: {
+    github:
+      "https://github.com/GSaiCharanTeja/Portfolio-frontend",
+
+    demo:
+      "https://portfolio-frontend-4hkb.onrender.com/",
+  },
+},
+  {
+    id: 2,
     title: "CivicConnect",
 
     image: "/projects/civic.png",
@@ -26,7 +52,7 @@ const projects = [
     },
   },
   {
-    id: 2,
+    id: 3,
     title: "Task Management System",
 
     // No image yet — placeholder will be displayed
@@ -53,7 +79,7 @@ const projects = [
     },
   },
   {
-    id: 3,
+    id: 4,
     title: "Student Management System",
 
     image: "/projects/sts.png",

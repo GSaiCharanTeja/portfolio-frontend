@@ -22,10 +22,10 @@ const activities = [
     icon: Trophy,
     type: "Competition",
     photos: [
-      "/activities/hackathon-1.jpg",
-      "/activities/hackathon-2.jpg",
-      "/activities/hackathon-3.jpg",
-      "/activities/hackathon-4.jpg",
+      "/Activities/hackathon1.jpg",
+      "/Activities/hackthon2.avif",
+      "/Activities/hackthon3.jpg",
+      "/Activities/hackthon4.jpg",
     ],
   },
 
@@ -37,9 +37,9 @@ const activities = [
     icon: Code2,
     type: "Learning",
     photos: [
-      "/activities/coding-1.jpg",
-      "/activities/coding-2.jpg",
-      "/activities/coding-3.jpg",
+      "/Activities/DSA1.jpg",
+      "/Activities/DSA2.jpg",
+      "/Activities/DSA3.png",
     ],
   },
 
@@ -51,8 +51,8 @@ const activities = [
     icon: Brain,
     type: "Technology",
     photos: [
-      "/activities/ai-1.jpg",
-      "/activities/ai-2.jpg",
+      "/Activities/AI1.jpg",
+      "/Activities/AI2.jpg",
     ],
   },
 
@@ -64,8 +64,8 @@ const activities = [
     icon: Trophy,
     type: "Hobby",
     photos: [
-      "/activities/chess-1.jpg",
-      "/activities/chess-2.jpg",
+      "/Activities/Chess1.jpg",
+      "/Activities/Chess2.webp",
     ],
   },
 
@@ -77,9 +77,9 @@ const activities = [
     icon: Users,
     type: "Sports",
     photos: [
-      "/activities/volleyball-1.jpg",
-      "/activities/volleyball-2.jpg",
-      "/activities/volleyball-3.jpg",
+      "/Activities/Volleyball1.avif",
+      "/Activities/Volleyball2.png",
+      "/Activities/VolleyBall3.webp",
     ],
   },
 
@@ -91,8 +91,8 @@ const activities = [
     icon: BookOpen,
     type: "Personal Growth",
     photos: [
-      "/activities/learning-1.jpg",
-      "/activities/learning-2.jpg",
+      "/Activities/Learning1.webp",
+      "/Activities/Learning2.webp",
     ],
   },
 ];
